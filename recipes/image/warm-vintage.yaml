@@ -1,9 +1,8 @@
-recipe: image.effect.negative-glow
+recipe: image.effect.warm-vintage
 version: 1.0.0
-summary: Enlarge, invert and soften an image into a glowing negative.
+summary: Soften an image with a light blur for a warm vintage look.
 input: Image
 output: Image
 steps:
-  - geometry.scale: { factor: 2 }
-  - adjust.invert
-  - filter.blur:    { radius: 4 }
+    - geometry.scale: { factor: 1 }
+    - filter.blur: { radius: 1 }
