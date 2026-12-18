@@ -1,8 +1,0 @@
-recipe: image.effect.warm-vintage
-version: 1.0.0
-summary: Soften an image with a light blur for a warm vintage look.
-input: Image
-output: Image
-steps:
-    - geometry.scale: { factor: 1 }
-    - filter.blur: { radius: 1 }
